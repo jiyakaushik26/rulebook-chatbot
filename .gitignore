@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.ruff_cache/
+.mypy_cache/
+.streamlit/secrets.toml
+
+# The uploaded handbook may contain private company information.
+data/rulebook.pdf
+chroma_db/*
+!chroma_db/.gitkeep
